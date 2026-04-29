@@ -1,0 +1,6 @@
+.exercism/
+__pycache__/
+.pytest_cache/
+.venv/
+HELP.md
+HINTS.md
